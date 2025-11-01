@@ -1,0 +1,11 @@
+{
+  "network": "celoSepolia",
+  "chainId": "11142220",
+  "contractAddress": "0xd3C543785354A0f805932911163974a2263E1293",
+  "deployer": "0x2F83a41E77c57B065Be5022c11595f4bf2eE9eF1",
+  "deploymentTime": "2025-10-31T14:27:19.968Z",
+  "transactionHash": "0x88a0c7fbc52e9ed414447de796f0ffb33e946acffd3d00a1bbf3930d7ab76d2b",
+  "blockNumber": 8636844,
+  "platformFee": "100",
+  "verified": false
+}
